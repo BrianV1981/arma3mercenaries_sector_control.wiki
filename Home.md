@@ -1,6 +1,6 @@
 
 
-# Step-by-Step Guide: Setting Up Enhanced Sector Control Respawn Management
+# Step-by-Step Guide: Setting Up *Enhanced Sector Control Respawn Management
 
 This guide will walk you through the process of setting up the `fn_respawn_sectorControl_noAlignment_1.sqf` script in your Arma 3 mission. This script dynamically manages respawn points based on sector control, with each faction (NATO, CSAT, Independent) having its own respawn point without any alliances.
 
@@ -57,4 +57,6 @@ This guide will walk you through the process of setting up the `fn_respawn_secto
 - **Script Execution:** This script is triggered whenever the sector changes control, ensuring that only the controlling faction has access to the respawn point.
 
 By following these steps, you will have a fully functional sector control respawn management system in your Arma 3 mission. Happy mission making!
+
+*Follow the same directions for the non-enhanced version without the dynamic notification and allies/alignment logic.
 
